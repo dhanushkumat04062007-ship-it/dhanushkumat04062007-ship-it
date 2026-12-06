@@ -1,32 +1,31 @@
-# Hi, I'm Dhanush Kumar👋
+<div align="center">
 
-Full-stack developer building web apps for education: student portals, admission tools and campus utilities. I run **DS Tech Developers**, serve as Vice President of the **SAP Tech Club**, and am the PR Domain Head of the **CINTEL Student Association**.
+<img src="profile/cards/header.svg" width="100%" alt="Dhanush Kumar - GitHub profile"/>
 
-## What I work with
+<img src="https://komarev.com/ghpvc/?username=dhanushkumat04062007-ship-it&color=FF8A3D&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS
-**Mobile:** Flutter, Dart
-**Backend:** Node.js, Express, Supabase, REST APIs, JWT
-**Database:** MySQL
-**Bots and automation:** Python, python-telegram-bot, Google Sheets API
-**AI:** Local LLMs with Ollama
+<img src="profile/cards/about.svg" width="100%" alt="About me"/>
 
-## Projects
+<img src="profile/cards/tech-stack.svg" width="100%" alt="Tech stack"/>
 
-| Project | What it does | Stack |
-|---|---|---|
-| School Management App (private repo) | School management system, now in testing ahead of its Play Store launch | Flutter, Dart, Supabase |
-| [SRM Query.AI](https://github.com/dhanushkumat04062007-ship-it/admission-query-chat-bot-SRM-) | Admission helpdesk chatbot that answers course, fee and hostel questions from live MySQL data using a local LLM, with student, guest and admin access | Next.js, TypeScript, Express, MySQL, Ollama |
-| [InternLink](https://github.com/dhanushkumat04062007-ship-it/Internlink) | Internship portal where students apply and track applications, and companies post openings and review applicants | React, Express, MySQL |
-| [Unify-Ed](https://github.com/dhanushkumat04062007-ship-it/unify-ed) | University assistant dashboard with chat support, exam updates, timetable, question papers, complaints and faculty search (frontend prototype) | React, Vite, Tailwind CSS |
-| [EditorsHub-AURA Bot](https://github.com/dhanushkumat04062007-ship-it/editorshub-telebot) | Telegram bot marketplace for video editing: client orders, editor registration with a skill test, job assignment and an admin dashboard | Python, python-telegram-bot, Google Sheets |
+<img src="profile/cards/stats.svg" width="49%" alt="GitHub stats"/><img src="profile/cards/languages.svg" width="49%" alt="Most used languages"/>
 
-## Currently
+<img src="profile/cards/streak.svg" width="100%" alt="Contribution streak"/>
 
-- Testing the School Management App for its Play Store launch
-- Adding authentication and live demos to the web projects above
-- Building digital tools for schools and colleges
+<img src="profile/cards/tetris.svg" width="100%" alt="Contribution Tetris"/>
 
-## Get in touch
+<img src="profile/cards/activity.svg" width="100%" alt="Contribution activity"/>
 
-Open an issue on any of my repositories, or reach me through my GitHub profile.
+<img src="profile/cards/trophies.svg" width="100%" alt="Trophy cabinet"/>
+
+<img src="profile/cards/achievements.svg" width="100%" alt="GitHub achievements"/>
+
+<a href="https://github.com/dhanushkumat04062007-ship-it/admission-query-chat-bot-SRM-"><img src="profile/cards/project-1.svg" width="49%" alt="admission-query-chat-bot-SRM-"/></a><a href="https://github.com/dhanushkumat04062007-ship-it/Internlink"><img src="profile/cards/project-2.svg" width="49%" alt="Internlink"/></a>
+
+<a href="https://github.com/dhanushkumat04062007-ship-it/unify-ed"><img src="profile/cards/project-3.svg" width="49%" alt="unify-ed"/></a><a href="https://github.com/dhanushkumat04062007-ship-it/editorshub-telebot"><img src="profile/cards/project-4.svg" width="49%" alt="editorshub-telebot"/></a>
+
+<a href="mailto:sjabezlin@gmail.com"><img src="profile/cards/link-email.svg" width="13.4%" alt="Email"/></a><a href="https://www.linkedin.com/in/jabezlin-sam-0802443b9"><img src="profile/cards/link-linkedin.svg" width="13.4%" alt="LinkedIn"/></a><a href="https://github.com/dhanushkumat04062007-ship-it"><img src="profile/cards/link-github.svg" width="13.4%" alt="GitHub"/></a>
+
+<img src="profile/cards/footer.svg" width="100%" alt="Thanks for stopping by"/>
+
+</div>
