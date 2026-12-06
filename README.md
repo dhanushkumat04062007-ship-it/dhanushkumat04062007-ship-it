@@ -24,7 +24,7 @@
 
 <a href="https://github.com/dhanushkumat04062007-ship-it/unify-ed"><img src="profile/cards/project-3.svg" width="49%" alt="unify-ed"/></a><a href="https://github.com/dhanushkumat04062007-ship-it/editorshub-telebot"><img src="profile/cards/project-4.svg" width="49%" alt="editorshub-telebot"/></a>
 
-<a href="mailto:sjabezlin@gmail.com"><img src="profile/cards/link-email.svg" width="13.4%" alt="Email"/></a><a href="https://www.linkedin.com/in/jabezlin-sam-0802443b9"><img src="profile/cards/link-linkedin.svg" width="13.4%" alt="LinkedIn"/></a><a href="https://github.com/dhanushkumat04062007-ship-it"><img src="profile/cards/link-github.svg" width="13.4%" alt="GitHub"/></a>
+<a href="mailto:dhanushkumar.official.46@gmail.com"><img src="profile/cards/link-email.svg" width="13.4%" alt="Email"/></a><a href="https://www.linkedin.com/in/dhanush-kumar-93bb31324"><img src="profile/cards/link-linkedin.svg" width="13.4%" alt="LinkedIn"/></a><a href="https://github.com/dhanushkumat04062007-ship-it"><img src="profile/cards/link-github.svg" width="13.4%" alt="GitHub"/></a>
 
 <img src="profile/cards/footer.svg" width="100%" alt="Thanks for stopping by"/>
 
