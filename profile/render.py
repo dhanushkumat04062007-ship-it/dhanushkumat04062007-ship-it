@@ -30,8 +30,8 @@ CONFIG = dict(
     degree="B.Tech CSE (AI/ML) · 3rd year",
     learning="shipping the School Management App and adding auth to my web projects",
     status="open to internships",
-    email="sjabezlin@gmail.com",
-    linkedin="https://www.linkedin.com/in/jabezlin-sam-0802443b9",
+    email="dhanushkumar.official.46@gmail.com",
+    linkedin="https://www.linkedin.com/in/dhanush-kumar-93bb31324",
     projects=[
         dict(repo="admission-query-chat-bot-SRM-", desc="SRM Query.AI: admission helpdesk chatbot answering course, fee and hostel questions from live MySQL data with a local LLM.",
              lang="TypeScript", tech=["nextdotjs", "mysql", "ollama"]),
