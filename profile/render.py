@@ -41,6 +41,8 @@ CONFIG = dict(
              lang="JavaScript", tech=["react", "vite", "tailwindcss"]),
         dict(repo="editorshub-telebot", desc="EditorsHub-AURA: Telegram bot marketplace for video editing with orders, skill tests, job assignment and an admin dashboard.",
              lang="Python", tech=["python", "telegram", "googlesheets"]),
+        dict(repo="AgriAI", desc="AgriAI: ML crop recommender that picks crops from soil N, P, K, pH and climate, with Shapley-value explanations.",
+             lang="Python", tech=["scikitlearn", "python", "streamlit"]),
     ],
 )
 
@@ -1215,9 +1217,9 @@ def main():
     D = load_data()
     card_header(D); card_about(D); card_tech(D); card_stats(D); card_langs(D)
     card_streak(D); card_tetris(D); card_activity(D); card_trophies(D); card_achievements(D)
-    palette = [C["tang"], C["blush"], C["sage"], C["butter"]]
+    palette = [C["tang"], C["blush"], C["sage"], C["butter"], "#9FC9FF"]
     for i, p in enumerate(CONFIG["projects"]):
-        card_project(D, i, p, palette[i % 4])
+        card_project(D, i, p, palette[i % len(palette)])
     card_button(D, "email", "gmail", "Email"); card_button(D, "linkedin", "linkedin", "LinkedIn"); card_button(D, "github", "github", "GitHub")
     card_footer(D)
     write_readme()

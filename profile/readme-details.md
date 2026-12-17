@@ -18,6 +18,7 @@ Full-stack developer building web apps for education: student portals, admission
 | [InternLink](https://github.com/dhanushkumat04062007-ship-it/Internlink) | Internship portal where students apply and track applications, and companies post openings and review applicants | React, Express, MySQL |
 | [Unify-Ed](https://github.com/dhanushkumat04062007-ship-it/unify-ed) | University assistant dashboard with chat support, exam updates, timetable, question papers, complaints and faculty search (frontend prototype) | React, Vite, Tailwind CSS |
 | [EditorsHub-AURA Bot](https://github.com/dhanushkumat04062007-ship-it/editorshub-telebot) | Telegram bot marketplace for video editing: client orders, editor registration with a skill test, job assignment and an admin dashboard | Python, python-telegram-bot, Google Sheets |
+| [AgriAI](https://github.com/dhanushkumat04062007-ship-it/AgriAI) ([live app](https://agriai-crop-recommender.streamlit.app)) | Machine-learning crop recommender: a stacking ensemble suggests crops for a field from soil N, P, K, pH and climate across 64 crops, with Shapley-value explanations, a soil fix advisor and a climate stress test | Python, scikit-learn, Streamlit |
 
 ## Currently
 
